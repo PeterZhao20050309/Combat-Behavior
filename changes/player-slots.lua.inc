@@ -1,0 +1,4 @@
+-- (HellForge port) the player table holds one slot per player (Helldiver network id at +936 + 32 i). The release
+  -- read slot 0 only, but under HellForge the local player is not always slot 0, and every feature that needs "you"
+  -- (your own safety, your dog) stayed off with "helldiver is not ours". Now every slot is checked and the one whose
+  -- Helldiver this machine is in charge of is taken; the slots are written to the log once, for the record.
