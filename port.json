@@ -1,0 +1,158 @@
+{
+  "upstream": "5.2.0",
+  "version": "5.2.0-hf5",
+  "members": 110,
+  "input_bytes": 1699396,
+  "input_sha256": "7e6ad0bee99f8ecf4edb3df99c2209cbdc5acf04de3433556e503b306775627e",
+  "output_sha256": "0f4d69900e7d9851b9133c6aad6189c4516368fb4c660916fef721ac8ff22c7c",
+  "renames": {
+    "Marker Opacity 75/9ba626afa44a3aa3.patch_0": "Marker Opacity 70/9ba626afa44a3aa3.patch_0",
+    "Marker Opacity 75/9ba626afa44a3aa3.patch_0.gpu_resources": "Marker Opacity 70/9ba626afa44a3aa3.patch_0.gpu_resources",
+    "Marker Opacity 75/9ba626afa44a3aa3.patch_0.stream": "Marker Opacity 70/9ba626afa44a3aa3.patch_0.stream"
+  },
+  "edits": {
+    "Smarter Guard Dogs/9ba626afa44a3aa3.patch_0": [
+      {
+        "at": 32,
+        "remove": 2,
+        "hex": "35be"
+      },
+      {
+        "at": 160,
+        "remove": 2,
+        "hex": "75bd"
+      },
+      {
+        "at": 192,
+        "remove": 2,
+        "hex": "6dbd"
+      },
+      {
+        "at": 1643,
+        "remove": 0,
+        "text": "-hf5"
+      },
+      {
+        "at": 69987,
+        "remove": 0,
+        "fragment": "changes/entity-records.lua.inc"
+      },
+      {
+        "at": 82026,
+        "remove": 115,
+        "fragment": "changes/player-slots.lua.inc"
+      },
+      {
+        "at": 82184,
+        "remove": 271,
+        "fragment": "changes/player-lookup.lua.inc"
+      },
+      {
+        "at": 148723,
+        "remove": 1,
+        "text": "0.7"
+      },
+      {
+        "at": 148728,
+        "remove": 0,
+        "text": "   -- (HellForge port: 70% when no option is installed)"
+      },
+      {
+        "at": 419191,
+        "remove": 0,
+        "fragment": "changes/player-motion-settings.lua.inc"
+      },
+      {
+        "at": 420083,
+        "remove": 28,
+        "fragment": "changes/crossing-check.lua.inc"
+      },
+      {
+        "at": 553683,
+        "remove": 0,
+        "fragment": "changes/movement-estimate.lua.inc"
+      },
+      {
+        "at": 600419,
+        "remove": 1
+      },
+      {
+        "at": 600427,
+        "remove": 0,
+        "text": "   -- (HellForge port: 70% replaces 75% and is the default)"
+      },
+      {
+        "at": 608488,
+        "remove": 1,
+        "text": "D"
+      },
+      {
+        "at": 608490,
+        "remove": 2,
+        "text": "fa"
+      },
+      {
+        "at": 608493,
+        "remove": 1,
+        "text": "lt"
+      },
+      {
+        "at": 608497,
+        "remove": 1,
+        "text": "0"
+      },
+      {
+        "at": 608898,
+        "remove": 1,
+        "text": "3"
+      },
+      {
+        "at": 608929,
+        "remove": 1,
+        "text": "3"
+      }
+    ],
+    "Marker Opacity 75/9ba626afa44a3aa3.patch_0": [
+      {
+        "at": 32,
+        "remove": 1,
+        "hex": "a9"
+      },
+      {
+        "at": 160,
+        "remove": 1,
+        "hex": "e9"
+      },
+      {
+        "at": 192,
+        "remove": 1,
+        "hex": "e1"
+      },
+      {
+        "at": 364,
+        "remove": 1,
+        "text": "0"
+      },
+      {
+        "at": 423,
+        "remove": 1
+      }
+    ],
+    "manifest.json": [
+      {
+        "at": 114,
+        "remove": 0,
+        "text": "-hf5"
+      },
+      {
+        "at": 12141,
+        "remove": 0,
+        "text": "          \"Name\": \"Default (70%)\",\n          \"Description\": \"The markers at 70% opacity.\",\n          \"Image\": \"options/option_marker_opacity.png\",\n          \"Include\": [\n            \"Marker Opacity 70\"\n          ]\n        },\n        {\n"
+      },
+      {
+        "at": 12339,
+        "remove": 234
+      }
+    ]
+  }
+}
